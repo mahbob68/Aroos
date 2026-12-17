@@ -1,0 +1,13 @@
+{
+  "telegram_channels": [
+    "ideZibaye"
+  ],
+  "max_videos_per_run": 5,
+  "min_post_delay": 35,
+  "max_post_delay": 65,
+  "remove_terms": [
+    "@ideZibaye",
+    "t.me/ideZibaye"
+  ],
+  "hashtags": "#عروس #میکاپ"
+}
