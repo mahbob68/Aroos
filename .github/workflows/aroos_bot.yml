@@ -1,8 +1,6 @@
 name: Aroos Telegram to MyDot
 
 on:
-  schedule:
-    - cron: "0 * * * *"
   workflow_dispatch:
     inputs:
       page:
